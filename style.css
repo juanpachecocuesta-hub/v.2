@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-size-xs: 12px;
+  --font-size-s: 14px;
+  --font-size-n: 16px;
+  --font-size-m: 18px;
+  --font-size-l: 24px;
+  --font-size-xl: 30px;
+  --font-size-xxl: 36px;
+  --font-size-xxxl: 48px;
+}
+
+body {
+  --font-size-xs: 12px;
+  --font-size-s: 14px;
+  --font-size-n: 16px;
+  --font-size-m: 18px;
+  --font-size-l: 24px;
+  --font-size-xl: 30px;
+  --font-size-xxl: 36px;
+  --font-size-xxxl: 48px;
+}
+
+:root {
+  --international-klein-blue-50: #eff0fe;
+  --international-klein-blue-100: #d6d8fc;
+  --international-klein-blue-200: #afb3f9;
+  --international-klein-blue-300: #8b92f6;
+  --international-klein-blue-400: #6873f3;
+  --international-klein-blue-500: #4254ef;
+  --international-klein-blue-600: #203ad5;
+  --international-klein-blue-700: #162aa2;
+  --international-klein-blue-800: #0f1f80;
+  --international-klein-blue-900: #071155;
+  --international-klein-blue-950: #030a3c;
+}
+
+body {
+  background-color: #f4f7ff;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+  font-size: var(--font-size-xxl);
+  justify-content: start;
+  align-items: center;
+}
+
+.navbar {
+  width: 100vw;
+  height: 80px;
+  background-color: var(--international-klein-blue-600);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+li {
+  list-style: none;
+  color: #fff;
+  font-family: sans-serif;
+  font-size: var(--font-size-m);
+}
+
+button {
+  display: inline-block;
+  width: 120px;
+  height: 40px;
+  text-align: center;
+  padding: 15px;
+  border-radius: 20px;
+  justify-content: end;
+  font-size: var(--font-size-n);
+  border: none;
+  justify-content: center;
+  align-items: center;
+}
+
+li:hover {
+  color: #030a3c;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.518);
+  cursor: pointer;
+}
+
+main {
+  width: 100vw;
+  height: 900px;
+}
+
+.presentarme {
+  width: 600px;
+  height: 250px;
+  background-color: #0f172a;
+  margin: auto;
+  margin-top: 10px;
+  border-radius: 9px;
+  padding: 30px 30px;
+  box-shadow: 2px 2px 1px black;
+}
+
+.nombres {
+  color: #f9fafb;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: var(--font-size-xl);
+  letter-spacing: 0px;
+  font-weight: bold;
+  font-weight: 600;
+}
+
+p {
+  margin-top: 17px;
+  font-family: sans-serif;
+  color: #f9fafb;
+  font-size: var(--font-size-m);
+  text-align: start;
+  line-height: 1.1;
+}
+
+.botones {
+  display: block;
+  width: 130px;
+  height: 40px;
+  text-align: center;
+  padding: 10px 1px;
+  border-radius: 20px;
+  font-size: var(--font-size-n);
+  border: none;
+  background-color: #fff;
+  background-color: #3b82f6;
+  color: #fff;
+  font-size: var(--font-size-m);
+  margin-right: 10px;
+}
+
+.botoness {
+  width: 520px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.botones:hover {
+  background-color: #60a5fa;
+  cursor: pointer;
+}
+
+.botones:active {
+  background-color: #4597fb;
+  cursor: pointer;
+}
+
+
+.tarjetas_proyectos {
+  padding: 70px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tarjeta1 {
+  width: 370px;
+  height: 260px;
+  background-color: #0b1636;
+  text-align: center;
+  padding: 30px 25px;
+  border-radius: 15px;
+  transition: background-color 0.3s ease, transform 0.4s ease;
+}
+.paraffo2 {
+  text-align: center;
+  font-size: var(--font-size-m);
+  font-weight: bold;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+h3 {
+  color: #fff;
+  font-weight: bold;
+  font-weight: 700;
+  font-family: sans-serif;
+  font-size: var(xl);
+  margin-top: 15px;
+}
+
+span {
+  font-size: var(--font-size-xxl);
+}
+
+.tarjeta1:hover {
+  background-color: #1e3dfa;
+  transform: translateY(-10px);
+}
+
+.titulo {
+  font-size: var(--font-size-xxl);
+  text-align: center;
+  margin-top: 100px;
+  font-family: sans-serif;
+  color: var(--international-klein-blue-600);
+}
+
+.subtitulo {
+  font-family: sans-serif;
+  color: rgb(60, 58, 58);
+  text-align: center;
+  margin-top: 50px;
+}
